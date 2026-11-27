@@ -1,0 +1,10 @@
+N=400 tempo=0.9s falhas=9 ; n com 8-conexo != 4-conexo nas camadas: 3
+('geo!=proponente', 36, [(2, 3, 91)], [3])
+('geo!=impares', 36, [(2, 3, 91)], [3])
+('conjectura', 36, 9, 3, 2)
+('geo!=proponente', 210, [(7, 8, 576)], [8])
+('geo!=impares', 210, [(7, 8, 576)], [8])
+('conjectura', 210, 16, 2, 7)
+('geo!=proponente', 300, [(5, 6, 868)], [6])
+('geo!=impares', 300, [(5, 6, 868)], [6])
+('conjectura', 300, 18, 3, 5)

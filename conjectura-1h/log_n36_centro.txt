@@ -1,0 +1,8 @@
+n=36 celulas da camada 2, perto do centro (i-j em -3..3):
+(24, 26) i-j= -2
+(24, 27) i-j= -3
+(25, 26) i-j= -1
+(26, 24) i-j= 2
+(26, 25) i-j= 1
+(27, 24) i-j= 3
+larguras A249351 linha 36, centro: [2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2]

@@ -1,0 +1,3 @@
+A400974 b-file: n=1.. 10000 falhas 0
+A384230 b-file: n=1.. 87 falhas 0
+A280940 b-file (triangulo, ate n=33): igual
